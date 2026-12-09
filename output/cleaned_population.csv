@@ -1,0 +1,11 @@
+State,District,Year,Population,Gender,Region,Capital
+Karnataka,Bengaluru,2020,120000,Male,South,Bengaluru
+Karnataka,Mysuru,2020,90000,Female,South,Bengaluru
+Karnataka,Mangaluru,2021,85000,Male,South,Bengaluru
+Kerala,Kochi,2020,95000,Female,South,Thiruvananthapuram
+Kerala,Thiruvananthapuram,2021,110000,Male,South,Thiruvananthapuram
+Tamil Nadu,Chennai,2020,150000,Female,South,Chennai
+Tamil Nadu,Coimbatore,2021,100000,Male,South,Chennai
+Maharashtra,Mumbai,2020,200000,Female,West,Mumbai
+Maharashtra,Pune,2021,180000,Male,West,Mumbai
+Andhra Pradesh,Vijayawada,2020,75000,Female,South,Amaravati
